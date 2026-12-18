@@ -1,0 +1,46 @@
+{
+  "characters": [
+    {
+      "id": "CHAR-001",
+      "name": "루나",
+      "level": 5,
+      "hp": 90,
+      "max_hp": 100,
+      "potions": 2,
+      "accepted_quests": [
+        "QUEST-002"
+      ]
+    },
+    {
+      "id": "CHAR-002",
+      "name": "도윤",
+      "level": 2,
+      "hp": 40,
+      "max_hp": 100,
+      "potions": 0,
+      "accepted_quests": []
+    },
+    {
+      "id": "CHAR-003",
+      "name": "세라",
+      "level": 5,
+      "hp": 100,
+      "max_hp": 100,
+      "potions": 1,
+      "accepted_quests": []
+    }
+  ],
+  "quests": [
+    {
+      "id": "QUEST-001",
+      "name": "초급 던전",
+      "min_level": 4
+    },
+    {
+      "id": "QUEST-002",
+      "name": "마을 탐색",
+      "min_level": 1
+    }
+  ],
+  "potion_heal": 30
+}
